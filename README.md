@@ -37,4 +37,4 @@
 - `np.unique()` - to find unique elements from array
 - `np.arange()` - creates array for the given range
 - `np.argmin()`,`np.argmax()` - returns the index value of min and max element values.
-- `np.count_nonzeo()` - returns count of non zero elements in an array
+- `np.count_nonzero()` - returns count of non zero elements in an array
